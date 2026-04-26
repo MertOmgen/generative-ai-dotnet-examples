@@ -33,6 +33,21 @@ Ollama ile embedding üretimi ve Qdrant vektör veritabanı kullanarak semantik 
 
 ---
 
+### 3. `RAG` — Retrieval-Augmented Generation with Qdrant
+
+Qdrant vektör veritabanı, Ollama embedding modeli ve OpenAI uyumlu chat istemcisi kullanarak basit bir RAG (Retrieval-Augmented Generation) akışını gösterir.
+
+**Ele alınan konular:**
+- ✅ `IEmbeddingGenerator` ile belge ve sorgu embedding'i üretme
+- ✅ Qdrant koleksiyonu oluşturma, veri ekleme ve benzerlik araması
+- ✅ Retrieval + Prompt Augmentation + Generation adımlarından oluşan temel RAG akışı
+- ✅ Deterministic MD5 tabanlı UUID üretimi ile Qdrant point ID uyumluluğu
+- ✅ Orijinal string ID değerini payload içinde saklama
+
+**Kullanılan teknolojiler:** `.NET 8`, `Microsoft.Extensions.AI`, `Microsoft.Extensions.VectorData`, `OllamaSharp`, `OpenAI`, `Qdrant.Client`
+
+---
+
 ## 🚀 Başlarken
 
 ### Gereksinimler
@@ -40,6 +55,7 @@ Ollama ile embedding üretimi ve Qdrant vektör veritabanı kullanarak semantik 
 - [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8)
 - `Makale-ornekler` projesi için: GLM API anahtarı (veya OpenAI uyumlu herhangi bir API)
 - `Embedding-semantic-search` projesi için: [Ollama](https://ollama.com/) ve [Qdrant](https://qdrant.tech/)
+- `RAG` projesi için: [Ollama](https://ollama.com/), [Qdrant](https://qdrant.tech/) ve OpenAI uyumlu bir chat API
 
 ### Kurulum
 
@@ -64,16 +80,32 @@ Ollama ile embedding üretimi ve Qdrant vektör veritabanı kullanarak semantik 
    }
    ```
 
-3. **`Embedding-semantic-search`** için Ollama ve Qdrant'ın çalışır durumda olduğundan emin olun:
+3. **`Embedding-semantic-search`** ve **`RAG`** için Ollama ve Qdrant'ın çalışır durumda olduğundan emin olun:
    ```bash
    ollama pull nomic-embed-text-v2-moe
    docker run -p 6333:6333 -p 6334:6334 qdrant/qdrant
    ```
 
-4. Projeyi çalıştırın:
+4. **`RAG`** için `appsettings.json` dosyasını oluşturun:
+   ```bash
+   cp RAG/appsettings.example.json RAG/appsettings.json
+   ```
+   Ardından `appsettings.json` dosyasını kendi API bilgilerinizle doldurun:
+   ```json
+   {
+     "AI": {
+       "ApiKey": "YOUR_API_KEY_HERE",
+       "BaseUrl": "https://your-api-endpoint/",
+       "Model": "your-model-name"
+     }
+   }
+   ```
+
+5. Projeleri çalıştırın:
    ```bash
    dotnet run --project Makale-ornekler
    dotnet run --project Embedding-semantic-search
+   dotnet run --project RAG
    ```
 
 ---
