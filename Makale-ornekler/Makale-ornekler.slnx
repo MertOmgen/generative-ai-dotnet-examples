@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="../Embedding-semantic-search/Embedding-semantic-search.csproj" Id="d1bbe13f-bd44-4fa8-8a41-8e70ea27eeae" />
+  <Project Path="../RAG/RAG.csproj" Id="26335317-b114-441d-8735-98e61ec3ed89" />
   <Project Path="Makale-ornekler.csproj" />
 </Solution>

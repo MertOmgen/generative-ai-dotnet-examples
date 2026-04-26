@@ -1,15 +1,12 @@
 ﻿using Microsoft.Extensions.AI;
 using Microsoft.Extensions.Caching.Distributed;
-using Microsoft.Extensions.Caching.Memory;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using Microsoft.Extensions.Options;
 using OpenAI;
 using OpenTelemetry.Trace;
 using System.ClientModel;
-using System.Threading.RateLimiting;
 
 namespace Makale_ornekler
 {
