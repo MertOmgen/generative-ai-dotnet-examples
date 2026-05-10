@@ -48,6 +48,39 @@ Qdrant vektör veritabanı, Ollama embedding modeli ve OpenAI uyumlu chat istemc
 
 ---
 
+### 4. `VisionAI` — Görsel İçerik Analizi ve Soru Cevaplandırma
+
+OpenAI Vision modelini kullanarak görsel içerik analizi ve resim tabanlı soru cevaplandırma uygulamasını gösterir.
+
+**Ele alınan konular:**
+- ✅ OpenAI Vision API ile görsel içerik analizi
+- ✅ `DocumentQA` sınıfı ile resim tabanlı soru cevaplandırma
+- ✅ Yapılandırma yönetimi ve appsettings entegrasyonu
+
+**Kullanılan teknolojiler:** `.NET 8`, `OpenAI`, `Microsoft.Extensions.Configuration`
+
+---
+
+### 5. `Desenleri-Birlestirmek` — AI Desenleri Kombinasyonu
+
+Birden fazla AI desenini birleştirerek gerçek dünya problemlerine çözüm sunan dört farklı örnekten oluşan konsol uygulaması.
+
+**Ele alınan konular:**
+- ✅ **Görsel Belge Arama (Visual Document Search):** Vision API + Embedding + RAG kombinasyonu
+- ✅ **Müşteri Destek Botu (Customer Support Bot):** RAG + Function Calling + Streaming ile akıllı destek sistemi
+- ✅ **Akıllı Form İşleyici (Intelligent Form Processor):** Vision API ile yapılandırılmış çıktı elde etme
+- ✅ **Multi-Kaynak Bilgi Asistanı (Multi-Source Knowledge Assistant):** RAG + Function Calling + Embedding kombinasyonu
+
+**Özellikler:**
+- Modüler ve genişletilebilir proje yapısı
+- İnteraktif menü sistemi
+- Örnek veri setleri (belgeler, bilgi tabanı, ürünler)
+- Çeşitli AI desen kombinasyonlarının uygulanması
+
+**Kullanılan teknolojiler:** `.NET 8`, `Microsoft.Extensions.AI`, `Microsoft.Extensions.VectorData`, `OpenAI`, `OllamaSharp`, `Qdrant.Client`
+
+---
+
 ## 🚀 Başlarken
 
 ### Gereksinimler
@@ -56,6 +89,8 @@ Qdrant vektör veritabanı, Ollama embedding modeli ve OpenAI uyumlu chat istemc
 - `Makale-ornekler` projesi için: GLM API anahtarı (veya OpenAI uyumlu herhangi bir API)
 - `Embedding-semantic-search` projesi için: [Ollama](https://ollama.com/) ve [Qdrant](https://qdrant.tech/)
 - `RAG` projesi için: [Ollama](https://ollama.com/), [Qdrant](https://qdrant.tech/) ve OpenAI uyumlu bir chat API
+- `VisionAI` projesi için: OpenAI API anahtarı
+- `Desenleri-Birlestirmek` projesi için: [Ollama](https://ollama.com/), [Qdrant](https://qdrant.tech/) ve OpenAI uyumlu API anahtarı
 
 ### Kurulum
 
@@ -86,9 +121,10 @@ Qdrant vektör veritabanı, Ollama embedding modeli ve OpenAI uyumlu chat istemc
    docker run -p 6333:6333 -p 6334:6334 qdrant/qdrant
    ```
 
-4. **`RAG`** için `appsettings.json` dosyasını oluşturun:
+4. **`RAG`** ve **`Desenleri-Birlestirmek`** için `appsettings.json` dosyasını oluşturun:
    ```bash
    cp RAG/appsettings.example.json RAG/appsettings.json
+   cp Desenleri-Birlestirmek/appsettings.example.json Desenleri-Birlestirmek/appsettings.json
    ```
    Ardından `appsettings.json` dosyasını kendi API bilgilerinizle doldurun:
    ```json
@@ -101,12 +137,28 @@ Qdrant vektör veritabanı, Ollama embedding modeli ve OpenAI uyumlu chat istemc
    }
    ```
 
-5. Projeleri çalıştırın:
+5. **`VisionAI`** ve **`Desenleri-Birlestirmek`** için OpenAI API anahtarınızı yapılandırın
+
+6. Projeleri çalıştırın:
    ```bash
    dotnet run --project Makale-ornekler
    dotnet run --project Embedding-semantic-search
    dotnet run --project RAG
+   dotnet run --project VisionAI
+   dotnet run --project Desenleri-Birlestirmek
    ```
+
+---
+
+## 📝 Geliştirme Tarihi
+
+| Tarih | Commit | Açıklama |
+|-------|--------|----------|
+| 2026-05-10 | `0f076e9` | feat: add AI pattern combination console project - Desenleri-Birlestirmek projesi eklendi |
+| 2026-05-03 | `e5c7778` | Add VisionAI project for image-based QA with OpenAI Vision |
+| 2026-04-26 | `2618616` | docs: update README for new RAG project |
+| 2026-04-26 | `7c33782` | feat(RAG): add RAG project with Qdrant vector store and fix UUID point IDs |
+| 2026-04-20 | `1412f7a` | Initial commit: Microsoft.Extensions.AI middleware pipeline and embedding semantic search examples |
 
 ---
 
