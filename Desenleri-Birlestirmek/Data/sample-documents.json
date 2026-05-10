@@ -1,0 +1,72 @@
+[
+  {
+    "Id": "doc-001",
+    "Title": "Unilever Annual Report and Accounts 2024",
+    "Description": "Unilever’in 2024 yıllık faaliyet raporu. Finansal tablolar, gelir grafikleri, sürdürülebilirlik metrikleri, operasyonel performans analizleri ve yatırımcı sunum verileri içerir.",
+    "Category": "Finance",
+    "ImageUrl": "https://www.unilever.com/files/unilever-annual-report-and-accounts-2024.pdf"
+  },
+  {
+    "Id": "doc-002",
+    "Title": "Continental 2025 Annual Report",
+    "Description": "Continental AG’nin detaylı yıllık raporu. Şirket performansı, EBIT analizleri, operasyonel KPI’lar, üretim verileri, risk analizleri ve finansal grafikler içerir.",
+    "Category": "Finance",
+    "ImageUrl": "https://www.continental.com/fileadmin/__imported/sites/corporate/_international/english/hubpages/30_20investors/30_20reports/annual_20reports/downloads/annual-report-2025.pdf"
+  },
+  {
+    "Id": "doc-003",
+    "Title": "Employee Handbook Template - Workable",
+    "Description": "İnsan kaynakları süreçleri, onboarding, izin politikaları, şirket kuralları ve çalışan hakları gibi bölümler içeren kapsamlı employee handbook örneği.",
+    "Category": "Human Resources",
+    "ImageUrl": "https://resources.workable.com/wp-content/uploads/2017/09/Employee-Handbook.pdf"
+  },
+  {
+    "Id": "doc-004",
+    "Title": "Sample Employee Handbook for Small Businesses",
+    "Description": "Küçük işletmeler için hazırlanmış örnek çalışan el kitabı. Şirket politikaları, disiplin süreçleri, çalışma standartları ve İK süreçlerini detaylandırır.",
+    "Category": "Human Resources",
+    "ImageUrl": "https://publiccounsel.org/wp-content/uploads/2021/12/Employee-Handbook-for-Nonprofits-and-Small-Businesses.pdf"
+  },
+  {
+    "Id": "doc-005",
+    "Title": "AWS Cloud Computing Overview Whitepaper",
+    "Description": "Amazon Web Services’in cloud computing mimarisi, servis yapıları, ölçeklenebilirlik modelleri ve bulut servis katmanlarını açıklayan teknik whitepaper.",
+    "Category": "Technology",
+    "ImageUrl": "https://docs.aws.amazon.com/pdfs/whitepapers/latest/aws-overview/aws-overview.pdf"
+  },
+  {
+    "Id": "doc-006",
+    "Title": "IBM Cloud Adoption Best Practices",
+    "Description": "IBM tarafından hazırlanan cloud adoption whitepaper’ı. Enterprise cloud migration stratejileri, mimari desenler ve operasyonel best practice’ler içerir.",
+    "Category": "Technology",
+    "ImageUrl": "https://www.ibm.com/cloud-computing/files/77_IDC_Whitepaper_BestPractice_for_Cloud_Adoption.pdf"
+  },
+  {
+    "Id": "doc-007",
+    "Title": "Cisco Architecting the Network for the Cloud",
+    "Description": "Cloud-ready network architecture, veri merkezi tasarımları, güvenlik katmanları ve ağ optimizasyon stratejileri hakkında teknik döküman.",
+    "Category": "Technology",
+    "ImageUrl": "https://www.cisco.com/c/dam/global/en_ca/solutions/midsize/docs/idc_architecting_the_network_for_the_cloud.pdf"
+  },
+  {
+    "Id": "doc-008",
+    "Title": "WIPO Annual Financial Report",
+    "Description": "World Intellectual Property Organization finansal raporu. Finansal pozisyon tabloları, varlık dağılımları ve resmi kurum finansal analiz grafikleri içerir.",
+    "Category": "Legal",
+    "ImageUrl": "https://www.wipo.int/edocs/pubdocs/en/wipo_pub_rn2021_18e.pdf"
+  },
+  {
+    "Id": "doc-009",
+    "Title": "Wellcome Annual Report 2025",
+    "Description": "Araştırma fonları, sağlık yatırımları, global sağlık projeleri ve organizasyonel performans verilerini içeren yıllık faaliyet raporu.",
+    "Category": "Healthcare",
+    "ImageUrl": "https://wellcome.org/insights/reports/wellcome-annual-report"
+  },
+  {
+    "Id": "doc-010",
+    "Title": "Dell Cloud Technology in Healthcare",
+    "Description": "Sağlık sektöründe cloud computing kullanımını, veri güvenliğini, SaaS mimarilerini ve sağlık sistemleri entegrasyonlarını açıklayan teknik whitepaper.",
+    "Category": "Healthcare",
+    "ImageUrl": "https://i.dell.com/sites/content/business/solutions/whitepapers/en/Documents/cloud-technology-healthcare.pdf"
+  }
+]

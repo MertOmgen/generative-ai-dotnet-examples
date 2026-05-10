@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "Name": "Enterprise Suite",
+    "Category": "Yazılım",
+    "Price": 4999.99,
+    "Stock": 150,
+    "Description": "Kurumsal düzeyde proje yönetimi, CRM ve analitik araçlar paketi"
+  },
+  {
+    "Id": 2,
+    "Name": "Pro Workstation X1",
+    "Category": "Donanım",
+    "Price": 24999.00,
+    "Stock": 45,
+    "Description": "32 çekirdek, 64GB RAM, 2TB NVMe SSD profesyonel iş istasyonu"
+  },
+  {
+    "Id": 3,
+    "Name": "Cloud Backup Pro",
+    "Category": "Yazılım",
+    "Price": 299.99,
+    "Stock": 999,
+    "Description": "5TB bulut yedekleme, otomatik senkronizasyon ve şifreleme"
+  },
+  {
+    "Id": 4,
+    "Name": "Network Switch 48P",
+    "Category": "Donanım",
+    "Price": 8999.00,
+    "Stock": 22,
+    "Description": "48 port gigabit managed switch, PoE+ desteği"
+  },
+  {
+    "Id": 5,
+    "Name": "Security Suite Plus",
+    "Category": "Yazılım",
+    "Price": 799.99,
+    "Stock": 500,
+    "Description": "Endpoint koruma, firewall yönetimi ve sızma testi araçları"
+  }
+]
