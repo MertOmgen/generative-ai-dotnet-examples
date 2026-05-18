@@ -81,6 +81,21 @@ Birden fazla AI desenini birleştirerek gerçek dünya problemlerine çözüm su
 
 ---
 
+### 6. `AgentsWithMAF` — Microsoft Agent Framework ile İlk Agent
+
+Microsoft Agent Framework kullanarak chat completion'dan agent tabanlı akışlara geçişi gösteren menü tabanlı konsol uygulaması.
+
+**Ele alınan konular:**
+- ✅ `IChatClient` ile temel chat completion örneği
+- ✅ `AsAIAgent` ile ilk agent oluşturma
+- ✅ Agent session ile konuşma hafızası
+- ✅ GLM-5 ve Ollama arasında provider esnekliği
+- ✅ OpenTelemetry ile agent çağrılarını izleme
+
+**Kullanılan teknolojiler:** `.NET 8`, `Microsoft.Agents.AI`, `Microsoft.Extensions.AI`, `OpenAI`, `OllamaSharp`, `OpenTelemetry`
+
+---
+
 ## 🚀 Başlarken
 
 ### Gereksinimler
@@ -91,6 +106,7 @@ Birden fazla AI desenini birleştirerek gerçek dünya problemlerine çözüm su
 - `RAG` projesi için: [Ollama](https://ollama.com/), [Qdrant](https://qdrant.tech/) ve OpenAI uyumlu bir chat API
 - `VisionAI` projesi için: OpenAI API anahtarı
 - `Desenleri-Birlestirmek` projesi için: [Ollama](https://ollama.com/), [Qdrant](https://qdrant.tech/) ve OpenAI uyumlu API anahtarı
+- `AgentsWithMAF` projesi için: GLM-5 veya OpenAI uyumlu chat API, provider esnekliği örneği için [Ollama](https://ollama.com/)
 
 ### Kurulum
 
@@ -139,13 +155,31 @@ Birden fazla AI desenini birleştirerek gerçek dünya problemlerine çözüm su
 
 5. **`VisionAI`** ve **`Desenleri-Birlestirmek`** için OpenAI API anahtarınızı yapılandırın
 
-6. Projeleri çalıştırın:
+6. **`AgentsWithMAF`** için `appsettings.json` dosyasını oluşturun:
+   ```bash
+   cp AgentsWithMAF/appsettings.example.json AgentsWithMAF/appsettings.json
+   ```
+   Ardından `appsettings.json` dosyasını kendi API bilgilerinizle doldurun:
+   ```json
+   {
+     "AI": {
+       "ApiKey": "YOUR_API_KEY_HERE",
+       "BaseUrl": "https://your-api-endpoint/",
+       "ChatModel": "glm-5-turbo",
+       "OllamaUri": "http://localhost:11434",
+       "OllamaModel": "your-ollama-model"
+     }
+   }
+   ```
+
+7. Projeleri çalıştırın:
    ```bash
    dotnet run --project Makale-ornekler
    dotnet run --project Embedding-semantic-search
    dotnet run --project RAG
    dotnet run --project VisionAI
    dotnet run --project Desenleri-Birlestirmek
+   dotnet run --project AgentsWithMAF
    ```
 
 ---
@@ -154,6 +188,7 @@ Birden fazla AI desenini birleştirerek gerçek dünya problemlerine çözüm su
 
 | Tarih | Commit | Açıklama |
 |-------|--------|----------|
+| 2026-05-18 | `c6670f0` | feat: add AgentsWithMAF examples |
 | 2026-05-10 | `0f076e9` | feat: add AI pattern combination console project - Desenleri-Birlestirmek projesi eklendi |
 | 2026-05-03 | `e5c7778` | Add VisionAI project for image-based QA with OpenAI Vision |
 | 2026-04-26 | `2618616` | docs: update README for new RAG project |
