@@ -15,7 +15,7 @@ internal static class ThreadMemoryDemo
 
         var session = await assistant.CreateSessionAsync();
 
-        var response1 = await assistant.RunAsync("My name is Bruno.", session);
+        var response1 = await assistant.RunAsync("My name is Mert.", session);
         Console.WriteLine($"Agent: {response1.Text}");
 
         var response2 = await assistant.RunAsync("What's my name?", session);
